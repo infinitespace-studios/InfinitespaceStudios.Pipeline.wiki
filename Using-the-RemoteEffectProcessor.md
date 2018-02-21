@@ -1,5 +1,3 @@
-#InfinitespaceStudios.Pipeline
-
 ## Installing the Pipeline
 
 To make use of the Pipeline Extensions you will need to add them to your project. The easiest way to do that is via Nuget.

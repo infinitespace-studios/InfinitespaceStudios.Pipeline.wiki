@@ -15,6 +15,10 @@ once that is done you need to setup wine so it will run
 
 `wineboot -i`
 
+Now you can install the Xact tooling using the `XNA Game Studio Platform Tools.msi`.
+
+`wine msiexec XNA Game Studio Platform Tools.msi /i /quiet /qn /norestart`
+
 ## Installing on Mac
 
 To get this working on Mac we need to use wine. We can install wine using Homebrew.
@@ -24,3 +28,7 @@ To get this working on Mac we need to use wine. We can install wine using Homebr
 We can then setup wine just as we do on Linux based systems.
 
 `wineboot -i`
+
+Now you can install the Xact tooling using the `XNA Game Studio Platform Tools.msi`.
+
+`wine msiexec XNA Game Studio Platform Tools.msi /i /quiet /qn /norestart`

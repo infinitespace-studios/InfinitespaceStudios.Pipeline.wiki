@@ -1,9 +1,26 @@
-The InfinitespaceStudios.Pipeline tooling comes with versions of the `XactImporter` and `XactProcessor`. In order to use these you will need to have the `XactBld3.exe` installed on your machine. 
+The InfinitespaceStudios.Pipeline tooling comes with versions of the `XactImporter` and `XactProcessor`. In order to use these you will need to have the `XactBld3.exe` installed on your machine. This is a tool what ships with the XNA 4.0 Refresh installer. You can get the latest installer from [XnaForVS2017](http://files.flatredball.com/content/XnaInstall/XnaForVS2017.zip) 
 
-Installing on Windows
+## Installing on Windows
 
+Follow the instructions at [FlatRedBall](http://flatredball.com/visual-studio-2017-xna-setup/). This will get you setup on Windows and VS2017.
 
+## Installing on Linux
 
-Installing on Mac/Linux
+To get this working on Linux you need to install wine. This can be done via your distributions package manager.
+On Debian based systems 
 
-To get this working on Mac and/or Linux we need to use wine.
+`apt-get install wine`
+
+once that is done you need to setup wine so it will run
+
+`wineboot -i`
+
+## Installing on Mac
+
+To get this working on Mac we need to use wine. We can install wine using Homebrew.
+
+`brew install wine`
+
+We can then setup wine just as we do on Linux based systems.
+
+`wineboot -i`

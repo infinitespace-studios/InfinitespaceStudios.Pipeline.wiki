@@ -31,4 +31,4 @@ We can then setup wine just as we do on Linux based systems.
 
 Now you can install the Xact tooling using the `XNA Game Studio Platform Tools.msi` from the [XnaForVS2017](http://files.flatredball.com/content/XnaInstall/XnaForVS2017.zip) zip file.
 
-`wine msiexec XNA Game Studio Platform Tools.msi /i /quiet /qn /norestart`
+`wine msiexec XNA\ Game\ Studio\ Platform\ Tools.msi /i /quiet /qn /norestart`

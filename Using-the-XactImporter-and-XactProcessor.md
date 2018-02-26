@@ -32,3 +32,9 @@ We can then setup wine just as we do on Linux based systems.
 Now you can install the Xact tooling using the `XNA Game Studio Platform Tools.msi` from the [XnaForVS2017](http://files.flatredball.com/content/XnaInstall/XnaForVS2017.zip) zip file.
 
 `wine msiexec XNA\ Game\ Studio\ Platform\ Tools.msi /i /quiet /qn /norestart`
+
+## Using the Importer and Processor
+
+Now that we have `XactBld3.exe` setup we can start processing `XACT` output. The `XACT` IDE itself can be used to generate the `.xap` files which contain your audio. This program runs on Windows.
+
+Once you have your `.xap` file you can add this to your `Content.mcgb` via the Pipeline Tools (or manually). Set the Importer to use `XapImporter` and Processor to `XapProcessor` then compile your content as normal. If the setup was done correctly you should see files like `SoundBank.xsb` and `WaveBank.xwb` appear in the appropriate directory in your Content folder.
